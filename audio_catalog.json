@@ -1,0 +1,521 @@
+{
+  "podcasts": [
+    {
+      "id": "214f09e380",
+      "title": "A Brain Reboot for Phantom Sea Legs",
+      "category": "MdDS",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 2.65,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/214f09e380.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/214f09e380.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "53ef69160a",
+      "title": "Dizziness Is Actually Five Distinct Conditions",
+      "category": "Sensory Strategy",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 6.46,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/53ef69160a.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/53ef69160a.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "cb9c312b1a",
+      "title": "Fix Dizziness by Rolling Like a Baby: Developmental Reset for PPPD",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 8.03,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/cb9c312b1a.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/cb9c312b1a.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "828bbca66a",
+      "title": "How Balance Issues Physically Change Your Brain",
+      "category": "Cognition & Brain Fog",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 18.15,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/828bbca66a.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/828bbca66a.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "07f384f044",
+      "title": "How Dizziness Physically Changes Your Brain",
+      "category": "Cognition & Brain Fog",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.0,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/07f384f044.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/07f384f044.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "9ddac3e979",
+      "title": "How Lyme Disease Hijacks Your Balance",
+      "category": "Lyme Disease",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.57,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/9ddac3e979.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/9ddac3e979.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "37d15be2c9",
+      "title": "How Pain and Dizziness Fuel Each Other",
+      "category": "Pain & Dizziness",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.48,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/37d15be2c9.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/37d15be2c9.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "3e66f067e8",
+      "title": "How the Brain Hallucinates Motion",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 10.74,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/3e66f067e8.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/3e66f067e8.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "f55d72b464",
+      "title": "How to End the Chronic Dizziness Loop: Sensory Reweighting Beyond Everyday Triggers",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.19,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/f55d72b464.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/f55d72b464.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "5f67b7a347",
+      "title": "How to Fix Your Brain's Balance Software",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.11,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/5f67b7a347.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/5f67b7a347.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "167bbd129e",
+      "title": "Japanese Herbs for the PPPD Brain Glitch",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 10.84,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/167bbd129e.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/167bbd129e.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "d8ce3624da",
+      "title": "Managing Barometric Pressure Migraines and Dizziness",
+      "category": "Weather & Barometric",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 7.66,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/d8ce3624da.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/d8ce3624da.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "c6e2f9bbb5",
+      "title": "Neck Dizziness, Sensor Glitches, and Migraines",
+      "category": "Vestibular Migraine",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 8.21,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/c6e2f9bbb5.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/c6e2f9bbb5.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "6c0bbbdb37",
+      "title": "PPPD Is Total Sensory Overload",
+      "category": "PPPD",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 7.79,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/6c0bbbdb37.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/6c0bbbdb37.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "8c10ebfec2",
+      "title": "PPPD Is Total Sensory Overload (Expanded Edition)",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 7.73,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/8c10ebfec2.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/8c10ebfec2.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "854631b576",
+      "title": "Peer Review Is Not Absolute Truth: Clinical Evidence vs. Practice",
+      "category": "Vestibular Testing",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 2.73,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/854631b576.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/854631b576.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "ca7355de6f",
+      "title": "Recalibrating Your Brain's Visual Balance Crutch",
+      "category": "Sensory Strategy",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 8.49,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/ca7355de6f.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/ca7355de6f.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "6f3dedd99d",
+      "title": "Relearning Gravity to Fix Chronic Dizziness: MdDS, PPPD, and Apraxia",
+      "category": "MdDS vs. PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.22,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/6f3dedd99d.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/6f3dedd99d.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "91b7dfab0b",
+      "title": "Reprogramming the Brain to End PPPD",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.76,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/91b7dfab0b.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/91b7dfab0b.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "0fc0f8e752",
+      "title": "Retraining Your Brain to Stop Dizziness",
+      "category": "PPPD",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 10.06,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/0fc0f8e752.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/0fc0f8e752.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "76482c9f51",
+      "title": "Rewiring Your Brain to Fix Dizziness",
+      "category": "PPPD",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 7.93,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/76482c9f51.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/76482c9f51.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "40e75e99fb",
+      "title": "Rewiring the Brain to Fix Dizziness: Beyond Conscious Override",
+      "category": "Sensory Strategy",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 7.76,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/40e75e99fb.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/40e75e99fb.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "2eb398f84c",
+      "title": "Rewiring the Dizzy Brain with Japanese Herbs",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.89,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/2eb398f84c.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/2eb398f84c.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "ac91afd2e0",
+      "title": "Sign Versus Symptom in Dizziness: Moving From Vague Complaints to Precision Diagnosis",
+      "category": "BPPV & Nystagmus",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 4.75,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/ac91afd2e0.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/ac91afd2e0.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "6ca31cfa4a",
+      "title": "Softening the Hard Gaze to Restore Balance",
+      "category": "Sensory Strategy",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 7.31,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/6ca31cfa4a.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/6ca31cfa4a.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "479b1d0cde",
+      "title": "Surviving Chronic Dizziness with the Stockdale Paradox",
+      "category": "Mindfulness & Autonomic",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 8.33,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/479b1d0cde.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/479b1d0cde.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "a6633a62c8",
+      "title": "Telling PPPD and MdDS Apart",
+      "category": "MdDS vs. PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.23,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/a6633a62c8.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/a6633a62c8.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "929f97809a",
+      "title": "The Brain That Stays at Sea",
+      "category": "MdDS",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 22.03,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/929f97809a.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/929f97809a.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "20a67072a1",
+      "title": "The Fight to Rename BPPV",
+      "category": "BPPV & Nystagmus",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.15,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/20a67072a1.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/20a67072a1.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "67b188f1be",
+      "title": "The Sensory Glitch Behind Athletic Injuries",
+      "category": "Sensory & Sports Performance",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.55,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/67b188f1be.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/67b188f1be.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "1dd88b4362",
+      "title": "The Sensory Orchestra Keeping You Upright",
+      "category": "Sensory Strategy",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 8.88,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/1dd88b4362.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/1dd88b4362.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "a1a25ad942",
+      "title": "The Sine Wave of Vestibular Healing",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 7.04,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/a1a25ad942.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/a1a25ad942.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "f741faadef",
+      "title": "The Six Hidden Drivers of Post-Concussion Syndrome",
+      "category": "Concussion & Post-TBI",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 8.93,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/f741faadef.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/f741faadef.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "81550b8683",
+      "title": "When Sea Legs Never Go Away",
+      "category": "MdDS",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 9.53,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/81550b8683.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/81550b8683.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "8b7f1dbdff",
+      "title": "Why Dizzy Patients Turn Into Statues: En Bloc Guarding and Oscillopsia",
+      "category": "Sensory Strategy",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 6.59,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/8b7f1dbdff.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/8b7f1dbdff.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "ea185abd76",
+      "title": "Why Driving Cures or Triggers Dizziness: The Driver-Passenger Paradox",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 8.95,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/ea185abd76.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/ea185abd76.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "58164d6810",
+      "title": "Why Highly Sensitive Brains Get Chronic Dizziness",
+      "category": "PPPD",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 7.37,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/58164d6810.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/58164d6810.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "c736d2e38a",
+      "title": "Why Neck Surgery Derails Your Balance",
+      "category": "Cervicogenic Dizziness",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.04,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/c736d2e38a.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/c736d2e38a.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "ac6b7bc5e4",
+      "title": "Why Residual Vertigo Still Ruins Your Golf Swing After BPPV",
+      "category": "BPPV & Nystagmus",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 8.69,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/ac6b7bc5e4.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/ac6b7bc5e4.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "6e8b64bf72",
+      "title": "Why Yoda Is Wrong About Recovery: Graded Engagement in Balance Rehab",
+      "category": "Mindfulness & Autonomic",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 9.09,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/6e8b64bf72.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/6e8b64bf72.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "285c0829cf",
+      "title": "Why Your Brain Ghosts Your Inner Ear (Vestibular Omission)",
+      "category": "PPPD",
+      "audience": "professional",
+      "audience_label": "Clinicians & Professionals",
+      "size_mb": 2.7,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/285c0829cf.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/285c0829cf.mp3",
+      "substack_url": "https://brianwerner.substack.com/"
+    },
+    {
+      "id": "443c5fabae",
+      "title": "Why Your Brain Still Feels Earthquakes (Post-Earthquake Dizziness)",
+      "category": "MdDS",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 9.16,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/443c5fabae.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/443c5fabae.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "d5ed616d1f",
+      "title": "Why Your Brain Won't Stop Rocking",
+      "category": "MdDS",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 9.62,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/d5ed616d1f.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/d5ed616d1f.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    },
+    {
+      "id": "d8903d084a",
+      "title": "Why Your Grit Keeps You Dizzy",
+      "category": "Sensory Strategy",
+      "audience": "patient",
+      "audience_label": "Patients & Families",
+      "size_mb": 6.55,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/mp3/d8903d084a.mp3",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/mp3/d8903d084a.mp3",
+      "substack_url": "https://dizzypt.substack.com/"
+    }
+  ],
+  "weather_mp4": [
+    {
+      "id": "b8fa3331f0",
+      "title": "Weather and Dizziness Pillar 2: Building Your Internal Biological Buffer",
+      "audience": "patient",
+      "size_mb": 3.57,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/weather_mp4/b8fa3331f0.mp4",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/weather_mp4/b8fa3331f0.mp4"
+    },
+    {
+      "id": "c385df7c40",
+      "title": "Weather and Dizziness Pillar 1: Creating a Speed Bump for Barometric Pressure",
+      "audience": "patient",
+      "size_mb": 3.06,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/weather_mp4/c385df7c40.mp4",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/weather_mp4/c385df7c40.mp4"
+    },
+    {
+      "id": "99b3379743",
+      "title": "The 4-Step Weather Defense Checklist for Barometric Dizziness",
+      "audience": "patient",
+      "size_mb": 3.32,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/weather_mp4/99b3379743.mp4",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/weather_mp4/99b3379743.mp4"
+    }
+  ],
+  "images": [
+    {
+      "title": "Sports Performance \u2014 Sensory Strategy",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/DIZZYPT1/zom-audio-library@main/images/SPORTS_PERFORMANCE.png",
+      "raw_url": "https://raw.githubusercontent.com/DIZZYPT1/zom-audio-library/main/images/SPORTS_PERFORMANCE.png"
+    }
+  ]
+}
